@@ -1,5 +1,5 @@
 context:
-  version: "1.3.0"
+  version: "1.3.1"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/p/poincare/poincare-${{ version }}.tar.gz
-    sha256: 6149bcbd39e6ec4a40c83abbead836a7cc2d95e838dc26eeac0a2c9aeed156ce
+    sha256: 3553034ab23d4ff807aa119e302893bb492500f723915c4f7137b6d7f32b67b2
 
 build:
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
